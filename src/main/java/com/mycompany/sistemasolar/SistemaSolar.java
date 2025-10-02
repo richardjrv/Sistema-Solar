@@ -20,5 +20,21 @@ public class SistemaSolar {
         System.out.println("La masa es: "+objplaneta1.masa);
         System.out.println("El volumen es: "+objplaneta1.volumen);
         System.out.println("La distancia media al sol "+objplaneta1.disMediaSol);
+        
+        System.out.println(" ");
+        //crear objeto
+        Planetas objplaneta2 =  new Planetas();
+        objplaneta2.nombre = "jupiter";
+        objplaneta2.cantidadSatelite = 3;
+        objplaneta2.masa =66.5;
+        objplaneta2.volumen= 9.1;
+        objplaneta2.disMediaSol = 5998.3;
+        
+        //mostrar informacion 
+        System.out.println("El nombre: "+objplaneta2.nombre);
+        System.out.println("La cantidad satelite: "+objplaneta2.cantidadSatelite);
+        System.out.println("La masa es: "+objplaneta2.masa);
+        System.out.println("El volumen es: "+objplaneta2.volumen);
+        System.out.println("La distancia media al sol "+objplaneta2.disMediaSol);
     }
 }
