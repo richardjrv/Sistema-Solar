@@ -9,7 +9,7 @@ package com.mycompany.sistemasolar;
  * @author PERSONAL
  */
 public enum TipoPlaneta {
-    
+    //tipos
     GASEOSO,
     TERRESTRE,
     ENANO

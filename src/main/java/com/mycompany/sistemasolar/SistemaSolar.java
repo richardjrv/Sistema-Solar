@@ -19,7 +19,7 @@ public class SistemaSolar {
         System.out.println("La cantidad satelite: "+objplaneta1.cantidadSatelite);
         System.out.println("La masa es: "+objplaneta1.masa);
         System.out.println("El volumen es: "+objplaneta1.volumen);
-        System.out.println("La distancia media al sol "+objplaneta1.disMediaSol);
+        System.out.println("La distancia media al sol: "+objplaneta1.disMediaSol);
         
         System.out.println(" ");
         //crear objeto
@@ -35,6 +35,6 @@ public class SistemaSolar {
         System.out.println("La cantidad satelite: "+objplaneta2.cantidadSatelite);
         System.out.println("La masa es: "+objplaneta2.masa);
         System.out.println("El volumen es: "+objplaneta2.volumen);
-        System.out.println("La distancia media al sol "+objplaneta2.disMediaSol);
+        System.out.println("La distancia media al sol: "+objplaneta2.disMediaSol);
     }
 }
